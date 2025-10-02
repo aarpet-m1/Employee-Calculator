@@ -1,0 +1,7 @@
+C:\Users\aaron\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\HW9\HW9\bin\Debug\HW9.exe.config
+C:\Users\aaron\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\HW9\HW9\bin\Debug\HW9.exe
+C:\Users\aaron\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\HW9\HW9\bin\Debug\HW9.pdb
+C:\Users\aaron\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\HW9\HW9\obj\Debug\HW9.csproj.AssemblyReference.cache
+C:\Users\aaron\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\HW9\HW9\obj\Debug\HW9.csproj.CoreCompileInputs.cache
+C:\Users\aaron\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\HW9\HW9\obj\Debug\HW9.exe
+C:\Users\aaron\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\HW9\HW9\obj\Debug\HW9.pdb

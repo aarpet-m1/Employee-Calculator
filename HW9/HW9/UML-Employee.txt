@@ -1,0 +1,37 @@
+﻿Text File-type UML for 'Employee.class'
+
+Employee
+	Methods
+		- Number	: int
+		- FirstName	: string
+		- LastName	: string
+		- TotalSales: decimal
+	Constants:
+		- TakeHome					= 0.09
+		- FederalTax				= 0.18
+		- RetirementContribution	= 0.10
+		- SocialSecurityTax			= 0.06
+	Constructors
+		+ Employee()
+			Default
+		+ Employee(int, string, string, decimal)
+			All Methods
+		+ Employee(int, string, decimal)
+			First Name only
+		+ Employee(int, decimal)
+			Number & Sales only
+		+ CalculatePay(decimal)	: void	
+		+ DisplayInfo()			: void
+	Accessors
+		+ GetNumber()	: int
+		+ GetFirstName(): string
+		+ GetLastName()	: string
+		+ GetSales()	: decimal
+	Mutators
+		+ SetNumber()	: int
+		+ SetFirstName(): string
+		+ SetLastName()	: string
+		+ SetSales()	: decimal
+	Destructor
+		~ Name () {}
+		
